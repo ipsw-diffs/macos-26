@@ -1,0 +1,121 @@
+{
+  "catalog_commit": "088a1cbe94897f292acf9b540f8f7b62e2953665",
+  "discovery": {
+    "anchor": {
+      "appledb_path": "osFiles/macOS/25x - 26.x/25G332.json",
+      "beta": false,
+      "build": "25G332",
+      "metadata_source": "appledb",
+      "rc": false,
+      "released": "2026-10-26T00:00:00Z",
+      "source": {
+        "input": "Mac17,6_26.7.2_25G332_OTA.zip",
+        "kind": "ota",
+        "sha256": "1e64ee09b06067536a70cf3d0dc58f900a62ccc58deb6d66f021a047da864753",
+        "size": 18360938594,
+        "url": "https://updates.cdn-apple.com/2026FallSeed/ca266b05-21b3-4cb3-9834-dbb9793c9f1e/com_apple_MobileAsset_MacSoftwareUpdate/3c3d48c385956aae294b42a9bb8d70fecf8126b4.zip"
+      },
+      "version": "26.7.2"
+    },
+    "appledb": {
+      "commit": "1748db257ab19177bd571c096d81a2561c94f118",
+      "repository": "https://github.com/littlebyteorg/appledb"
+    },
+    "appledb_platform": "macOS",
+    "device": "Mac17,6",
+    "edges": [
+      {
+        "from": {
+          "appledb_path": "osFiles/macOS/25x - 26.x/25G422.json",
+          "beta": false,
+          "build": "25G422",
+          "metadata_source": "appledb",
+          "rc": true,
+          "released": "2026-11-16T00:00:00Z",
+          "source": {
+            "input": "Mac17,6_26.7.4_25G422_OTA.zip",
+            "kind": "ota",
+            "sha256": "547ccc180e9ca7205ad7456bd70153b81c0c7e04f3ad7024d6aaa15feef5e869",
+            "size": 18355239318,
+            "url": "https://updates.cdn-apple.com/2026FallSeed/d126fb25-a9cf-415a-92e3-360bb4fcb52f/com_apple_MobileAsset_MacSoftwareUpdate/a809d74318ec539e638f2ca924e426c99949d446.zip"
+          },
+          "version": "26.7.4 RC"
+        },
+        "kind": "ota",
+        "to": {
+          "appledb_path": "osFiles/macOS/25x - 26.x/25G424.json",
+          "beta": false,
+          "build": "25G424",
+          "metadata_source": "appledb",
+          "rc": true,
+          "released": "2026-11-30T00:00:00Z",
+          "source": {
+            "input": "Mac17,6_26.7.4_25G424_OTA.zip",
+            "kind": "ota",
+            "sha256": "e634672c8f7b5e17a9cf6ae97f2c915ea5436f32965a3499fd1ead0bfd2f23e2",
+            "size": 18355245257,
+            "url": "https://updates.cdn-apple.com/2026FallSeed/21349548-16b0-4ae5-934a-289e7cb94f5f/com_apple_MobileAsset_MacSoftwareUpdate/59d484ed33c82ddce80de7a64600db3b8264d664.zip"
+          },
+          "version": "26.7.4 RC 3"
+        }
+      }
+    ],
+    "latest": {
+      "appledb_path": "osFiles/macOS/25x - 26.x/25G424.json",
+      "beta": false,
+      "build": "25G424",
+      "metadata_source": "appledb",
+      "rc": true,
+      "released": "2026-11-30T00:00:00Z",
+      "source": {
+        "input": "Mac17,6_26.7.4_25G424_OTA.zip",
+        "kind": "ota",
+        "sha256": "e634672c8f7b5e17a9cf6ae97f2c915ea5436f32965a3499fd1ead0bfd2f23e2",
+        "size": 18355245257,
+        "url": "https://updates.cdn-apple.com/2026FallSeed/21349548-16b0-4ae5-934a-289e7cb94f5f/com_apple_MobileAsset_MacSoftwareUpdate/59d484ed33c82ddce80de7a64600db3b8264d664.zip"
+      },
+      "version": "26.7.4 RC 3"
+    },
+    "major_version": 26,
+    "pallas": {
+      "deferred": [],
+      "queried": true,
+      "used": []
+    },
+    "platform": "macOS",
+    "schema_version": 2,
+    "source_inventory": {
+      "observed": 61,
+      "selected": 3
+    },
+    "status": "candidate",
+    "track_id": "macos-26"
+  },
+  "generator": {
+    "name": "ipsw",
+    "version": "Version: 3.1.756, BuildCommit: 0f9899147aa9f222bd8bfb3aba1ba600e6cd14b3"
+  },
+  "inputs": [
+    {
+      "role": "previous",
+      "sha256": "547ccc180e9ca7205ad7456bd70153b81c0c7e04f3ad7024d6aaa15feef5e869",
+      "size": 18355239318,
+      "url": "https://updates.cdn-apple.com/2026FallSeed/d126fb25-a9cf-415a-92e3-360bb4fcb52f/com_apple_MobileAsset_MacSoftwareUpdate/a809d74318ec539e638f2ca924e426c99949d446.zip"
+    },
+    {
+      "role": "next",
+      "sha256": "e634672c8f7b5e17a9cf6ae97f2c915ea5436f32965a3499fd1ead0bfd2f23e2",
+      "size": 18355245257,
+      "url": "https://updates.cdn-apple.com/2026FallSeed/21349548-16b0-4ae5-934a-289e7cb94f5f/com_apple_MobileAsset_MacSoftwareUpdate/59d484ed33c82ddce80de7a64600db3b8264d664.zip"
+    }
+  ],
+  "schema_version": 1,
+  "signatures": {
+    "commit": "81178cfe6c8869612ef092f6471fce3e17d95b20",
+    "repository": "https://github.com/blacktop/symbolicator"
+  },
+  "source_commit": "553fd16f5843a85b6c6de40dce0aebd7fdc32a10",
+  "source_tag": "payload/26_7_4_25G422_vs_26_7_4_25G424",
+  "workflow_commit": "43325e85d0311d1d430018651968f7eaf4110d66",
+  "workflow_run": "https://github.com/ipsw-diffs/macos-26/actions/runs/46522300500"
+}
