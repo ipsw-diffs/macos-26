@@ -25,6 +25,6 @@ jobs:
       contents: write
       issues: write
       pull-requests: write
-    uses: ipsw-diffs/diff-action/.github/workflows/diff.yml@661d7ef1e0eecb9d4075f88a43501c27dbb00604
+    uses: ipsw-diffs/diff-action/.github/workflows/diff.yml@a9ccb17fefc75d38008db36b678dff49e067188b
     with:
       poll: ${{ github.event_name == 'schedule' || inputs.poll == true }}
